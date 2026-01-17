@@ -25,10 +25,17 @@ function App() {
       <h2>web experiences</h2>
 
       <div id='glass-switch'>
-        <button id='switch-btn active'>Resume</button>
+        <button id='switch-btn-active'>Resume</button>
         <button id='switch-btn'>Hire Me</button>
       </div>
     </section>
+
+    <section id='skills-section'>
+      <div id='skill-1'>
+        <h1>HTML + CSS</h1>
+      </div>
+    </section>
+
     </div>
 
    
