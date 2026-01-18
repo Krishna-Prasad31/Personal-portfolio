@@ -73,6 +73,13 @@ header{
   border-width: 1.5px;
 }
 
+
+
+#Name{
+  color: orange;
+  
+}
+
 #glass-switch{
   display: inline-flex;
   gap: 4px;
@@ -92,6 +99,7 @@ header{
   padding: 10px 15px;
   border: solid;
   transition: 0.25s;
+  font-size: 1.5rem;
 }
 
 #switch-btn-active:hover{
@@ -110,6 +118,7 @@ header{
   padding: 10px 15px;
   border: solid;
   transition: 0.25s;
+  font-size: 1.5rem;
 }
 
 #switch-btn:hover{
@@ -141,5 +150,15 @@ header{
   border: 1px solid rgba(255, 255, 255, 0.25);
   box-shadow: 0 8 30px rgba(0, 0, 0, 0.12);
   margin-top: 24px;
+}
+
+#main-cards{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#division{
+  margin-bottom: 80px;
 }
 
